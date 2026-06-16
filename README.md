@@ -24,7 +24,7 @@ Designed with a modern dark theme and smooth navigation, the website provides vi
 
 ## 🌐 Live Demo
 
-🔗 Portfolio Website: 
+🔗 Portfolio Website:  https://avinashmanitiwari.github.io/AvinashManiTripathi/
 
 ## ✨ Features
 
